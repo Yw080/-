@@ -1,0 +1,297 @@
+{
+  "f01_all_normal.txt": {
+    "counts": {
+      "RED": 0,
+      "WATCH": 0,
+      "YELLOW": 0
+    },
+    "ordered": [],
+    "red": [],
+    "unresolved": [],
+    "watch": [],
+    "yellow": []
+  },
+  "f02_single_ldl_high.txt": {
+    "counts": {
+      "RED": 1,
+      "WATCH": 0,
+      "YELLOW": 0
+    },
+    "ordered": [
+      [
+        "低密度脂蛋白胆固醇",
+        "RED"
+      ]
+    ],
+    "red": [
+      "低密度脂蛋白胆固醇"
+    ],
+    "unresolved": [],
+    "watch": [],
+    "yellow": []
+  },
+  "f03_lipid_panel.txt": {
+    "counts": {
+      "RED": 1,
+      "WATCH": 0,
+      "YELLOW": 3
+    },
+    "ordered": [
+      [
+        "低密度脂蛋白胆固醇",
+        "RED"
+      ],
+      [
+        "总胆固醇",
+        "YELLOW"
+      ],
+      [
+        "甘油三酯",
+        "YELLOW"
+      ],
+      [
+        "高密度脂蛋白胆固醇",
+        "YELLOW"
+      ]
+    ],
+    "red": [
+      "低密度脂蛋白胆固醇"
+    ],
+    "unresolved": [],
+    "watch": [],
+    "yellow": [
+      "总胆固醇",
+      "甘油三酯",
+      "高密度脂蛋白胆固醇"
+    ]
+  },
+  "f04_liver_panel.txt": {
+    "counts": {
+      "RED": 0,
+      "WATCH": 0,
+      "YELLOW": 3
+    },
+    "ordered": [
+      [
+        "谷丙转氨酶",
+        "YELLOW"
+      ],
+      [
+        "谷氨酰转肽酶",
+        "YELLOW"
+      ],
+      [
+        "谷草转氨酶",
+        "YELLOW"
+      ]
+    ],
+    "red": [],
+    "unresolved": [],
+    "watch": [],
+    "yellow": [
+      "谷丙转氨酶",
+      "谷氨酰转肽酶",
+      "谷草转氨酶"
+    ]
+  },
+  "f05_renal_uric.txt": {
+    "counts": {
+      "RED": 1,
+      "WATCH": 1,
+      "YELLOW": 3
+    },
+    "ordered": [
+      [
+        "估算肾小球滤过率",
+        "RED"
+      ],
+      [
+        "尿酸",
+        "YELLOW"
+      ],
+      [
+        "肌酐",
+        "YELLOW"
+      ],
+      [
+        "胱抑素C",
+        "YELLOW"
+      ],
+      [
+        "尿素",
+        "WATCH"
+      ]
+    ],
+    "red": [
+      "估算肾小球滤过率"
+    ],
+    "unresolved": [],
+    "watch": [
+      "尿素"
+    ],
+    "yellow": [
+      "尿酸",
+      "肌酐",
+      "胱抑素C"
+    ]
+  },
+  "f06_cbc_abnormal.txt": {
+    "counts": {
+      "RED": 2,
+      "WATCH": 2,
+      "YELLOW": 2
+    },
+    "ordered": [
+      [
+        "血小板计数",
+        "RED"
+      ],
+      [
+        "血红蛋白",
+        "RED"
+      ],
+      [
+        "白细胞计数",
+        "YELLOW"
+      ],
+      [
+        "红细胞计数",
+        "YELLOW"
+      ],
+      [
+        "中性粒细胞百分比",
+        "WATCH"
+      ],
+      [
+        "红细胞压积",
+        "WATCH"
+      ]
+    ],
+    "red": [
+      "血小板计数",
+      "血红蛋白"
+    ],
+    "unresolved": [],
+    "watch": [
+      "中性粒细胞百分比",
+      "红细胞压积"
+    ],
+    "yellow": [
+      "白细胞计数",
+      "红细胞计数"
+    ]
+  },
+  "f07_borderline.txt": {
+    "counts": {
+      "RED": 0,
+      "WATCH": 3,
+      "YELLOW": 1
+    },
+    "ordered": [
+      [
+        "低密度脂蛋白胆固醇",
+        "YELLOW"
+      ],
+      [
+        "尿酸",
+        "WATCH"
+      ],
+      [
+        "空腹血糖",
+        "WATCH"
+      ],
+      [
+        "谷丙转氨酶",
+        "WATCH"
+      ]
+    ],
+    "red": [],
+    "unresolved": [],
+    "watch": [
+      "尿酸",
+      "空腹血糖",
+      "谷丙转氨酶"
+    ],
+    "yellow": [
+      "低密度脂蛋白胆固醇"
+    ]
+  },
+  "f08_missing_ref.txt": {
+    "counts": {
+      "RED": 0,
+      "WATCH": 0,
+      "YELLOW": 0
+    },
+    "ordered": [],
+    "red": [],
+    "unresolved": [
+      "低密度脂蛋白胆固醇",
+      "尿酸",
+      "总胆红素",
+      "谷丙转氨酶"
+    ],
+    "watch": [],
+    "yellow": []
+  },
+  "f09_single_space.txt": {
+    "counts": {
+      "RED": 1,
+      "WATCH": 1,
+      "YELLOW": 2
+    },
+    "ordered": [
+      [
+        "血红蛋白",
+        "RED"
+      ],
+      [
+        "尿酸",
+        "YELLOW"
+      ],
+      [
+        "谷丙转氨酶",
+        "YELLOW"
+      ],
+      [
+        "白细胞",
+        "WATCH"
+      ]
+    ],
+    "red": [
+      "血红蛋白"
+    ],
+    "unresolved": [],
+    "watch": [
+      "白细胞"
+    ],
+    "yellow": [
+      "尿酸",
+      "谷丙转氨酶"
+    ]
+  },
+  "f10_urine_thyroid.txt": {
+    "counts": {
+      "RED": 0,
+      "WATCH": 1,
+      "YELLOW": 1
+    },
+    "ordered": [
+      [
+        "促甲状腺激素",
+        "YELLOW"
+      ],
+      [
+        "尿潜血",
+        "WATCH"
+      ]
+    ],
+    "red": [],
+    "unresolved": [],
+    "watch": [
+      "尿潜血"
+    ],
+    "yellow": [
+      "促甲状腺激素"
+    ]
+  }
+}

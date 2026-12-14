@@ -1,0 +1,212 @@
+{
+  "version": "1.0",
+  "default_grade": "WATCH",
+  "grade_order": ["RED", "YELLOW", "WATCH"],
+  "grade_meaning": {
+    "RED": "需尽快就医或复查确认的异常",
+    "YELLOW": "需生活方式调整或定期复查",
+    "WATCH": "常见波动，无需处理但建议记录"
+  },
+  "rules": {
+    "低密度脂蛋白胆固醇": {
+      "aliases": ["LDL-C", "低密度脂蛋白"],
+      "high": "RED",
+      "borderline_high": "YELLOW"
+    },
+    "总胆固醇": {
+      "aliases": ["TC", "胆固醇"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "甘油三酯": {
+      "aliases": ["TG", "三酰甘油"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "高密度脂蛋白胆固醇": {
+      "aliases": ["HDL-C", "高密度脂蛋白"],
+      "low": "YELLOW",
+      "borderline_low": "WATCH"
+    },
+    "载脂蛋白B": {
+      "aliases": ["ApoB"],
+      "high": "WATCH"
+    },
+    "空腹血糖": {
+      "aliases": ["空腹葡萄糖", "GLU", "血糖"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH",
+      "low": "YELLOW"
+    },
+    "糖化血红蛋白": {
+      "aliases": ["HbA1c", "糖化血红蛋白A1c"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "胰岛素": {
+      "high": "WATCH"
+    },
+    "谷丙转氨酶": {
+      "aliases": ["ALT", "丙氨酸氨基转移酶"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "谷草转氨酶": {
+      "aliases": ["AST", "天门冬氨酸氨基转移酶"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "谷氨酰转肽酶": {
+      "aliases": ["GGT", "γ-谷氨酰转肽酶"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "碱性磷酸酶": {
+      "aliases": ["ALP"],
+      "high": "WATCH"
+    },
+    "总胆红素": {
+      "aliases": ["TBIL"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "直接胆红素": {
+      "aliases": ["DBIL"],
+      "high": "WATCH"
+    },
+    "间接胆红素": {
+      "aliases": ["IBIL"],
+      "high": "WATCH"
+    },
+    "白蛋白": {
+      "aliases": ["ALB"],
+      "low": "YELLOW",
+      "borderline_low": "WATCH"
+    },
+    "总蛋白": {
+      "low": "WATCH"
+    },
+    "尿酸": {
+      "aliases": ["UA", "血尿酸"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH",
+      "low": "WATCH"
+    },
+    "肌酐": {
+      "aliases": ["Cr", "CREA", "血肌酐"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH",
+      "low": "WATCH"
+    },
+    "尿素": {
+      "aliases": ["BUN", "尿素氮"],
+      "high": "WATCH"
+    },
+    "估算肾小球滤过率": {
+      "aliases": ["eGFR", "肾小球滤过率"],
+      "low": "RED",
+      "borderline_low": "YELLOW"
+    },
+    "胱抑素C": {
+      "aliases": ["CysC"],
+      "high": "YELLOW"
+    },
+    "血红蛋白": {
+      "aliases": ["HGB", "Hb"],
+      "low": "RED",
+      "borderline_low": "YELLOW",
+      "high": "WATCH"
+    },
+    "红细胞计数": {
+      "aliases": ["RBC"],
+      "low": "YELLOW",
+      "high": "WATCH"
+    },
+    "红细胞压积": {
+      "aliases": ["HCT"],
+      "low": "WATCH",
+      "high": "WATCH"
+    },
+    "平均红细胞体积": {
+      "aliases": ["MCV"],
+      "low": "WATCH",
+      "high": "WATCH"
+    },
+    "白细胞计数": {
+      "aliases": ["WBC"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH",
+      "low": "YELLOW",
+      "borderline_low": "WATCH"
+    },
+    "中性粒细胞百分比": {
+      "aliases": ["NEUT%"],
+      "high": "WATCH",
+      "low": "WATCH"
+    },
+    "淋巴细胞百分比": {
+      "aliases": ["LYMPH%"],
+      "high": "WATCH",
+      "low": "WATCH"
+    },
+    "血小板计数": {
+      "aliases": ["PLT"],
+      "low": "RED",
+      "borderline_low": "YELLOW",
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "促甲状腺激素": {
+      "aliases": ["TSH"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH",
+      "low": "YELLOW",
+      "borderline_low": "WATCH"
+    },
+    "游离甲状腺素": {
+      "aliases": ["FT4"],
+      "high": "YELLOW",
+      "low": "YELLOW"
+    },
+    "游离三碘甲状腺原氨酸": {
+      "aliases": ["FT3"],
+      "high": "YELLOW",
+      "low": "YELLOW"
+    },
+    "尿蛋白": {
+      "aliases": ["PRO", "尿蛋白定性"],
+      "high": "YELLOW"
+    },
+    "尿潜血": {
+      "aliases": ["BLD", "隐血"],
+      "high": "WATCH"
+    },
+    "尿白细胞": {
+      "aliases": ["LEU"],
+      "high": "WATCH"
+    },
+    "维生素D": {
+      "aliases": ["25-羟基维生素D"],
+      "low": "WATCH"
+    },
+    "同型半胱氨酸": {
+      "aliases": ["HCY"],
+      "high": "WATCH"
+    },
+    "癌胚抗原": {
+      "aliases": ["CEA"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    },
+    "甲胎蛋白": {
+      "aliases": ["AFP"],
+      "high": "YELLOW",
+      "borderline_high": "WATCH"
+    }
+  },
+  "notes": [
+    "本规则集是便于分流的默认值，不是诊断标准；上线前应由临床人员复核。",
+    "未命中任何规则的项目一律回落 default_grade，并标记 rule_missing: true。",
+    "同一项目未配置的状态（如只配了 high 没配 low）同样标记 rule_missing: true。"
+  ]
+}

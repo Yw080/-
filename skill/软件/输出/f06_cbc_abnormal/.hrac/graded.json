@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "age": 29,
+    "sex": "女",
+    "history": null,
+    "report_date": "2026-07-14",
+    "source_type": "text"
+  },
+  "items": [
+    {
+      "name": "血小板计数",
+      "value": 88.0,
+      "unit": "10^9/L",
+      "ref_low": 125.0,
+      "ref_high": 350.0,
+      "ref_text": "125-350",
+      "flag": "low",
+      "borderline": false,
+      "state": "low",
+      "matched_rule": "血小板计数",
+      "grade": "RED",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "血红蛋白",
+      "value": 98.0,
+      "unit": "g/L",
+      "ref_low": 115.0,
+      "ref_high": 150.0,
+      "ref_text": "115-150",
+      "flag": "low",
+      "borderline": false,
+      "state": "low",
+      "matched_rule": "血红蛋白",
+      "grade": "RED",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "白细胞计数",
+      "value": 11.2,
+      "unit": "10^9/L",
+      "ref_low": 3.5,
+      "ref_high": 9.5,
+      "ref_text": "3.5-9.5",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "白细胞计数",
+      "grade": "YELLOW",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "红细胞计数",
+      "value": 3.62,
+      "unit": "10^12/L",
+      "ref_low": 3.8,
+      "ref_high": 5.1,
+      "ref_text": "3.8-5.1",
+      "flag": "low",
+      "borderline": false,
+      "state": "low",
+      "matched_rule": "红细胞计数",
+      "grade": "YELLOW",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "中性粒细胞百分比",
+      "value": 78.0,
+      "unit": "%",
+      "ref_low": 40.0,
+      "ref_high": 75.0,
+      "ref_text": "40-75",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "中性粒细胞百分比",
+      "grade": "WATCH",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "红细胞压积",
+      "value": 31.5,
+      "unit": "%",
+      "ref_low": 35.0,
+      "ref_high": 45.0,
+      "ref_text": "35-45",
+      "flag": "low",
+      "borderline": false,
+      "state": "low",
+      "matched_rule": "红细胞压积",
+      "grade": "WATCH",
+      "rule_missing": false,
+      "section": "血常规",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    }
+  ],
+  "unresolved": [],
+  "red_set": [
+    "血小板计数",
+    "血红蛋白"
+  ],
+  "yellow_set": [
+    "白细胞计数",
+    "红细胞计数"
+  ],
+  "watch_set": [
+    "中性粒细胞百分比",
+    "红细胞压积"
+  ],
+  "ordered": [
+    {
+      "name": "血小板计数",
+      "grade": "RED"
+    },
+    {
+      "name": "血红蛋白",
+      "grade": "RED"
+    },
+    {
+      "name": "白细胞计数",
+      "grade": "YELLOW"
+    },
+    {
+      "name": "红细胞计数",
+      "grade": "YELLOW"
+    },
+    {
+      "name": "中性粒细胞百分比",
+      "grade": "WATCH"
+    },
+    {
+      "name": "红细胞压积",
+      "grade": "WATCH"
+    }
+  ],
+  "counts": {
+    "RED": 2,
+    "YELLOW": 2,
+    "WATCH": 2
+  },
+  "rule_missing": [],
+  "rules_path": "D:\\Users\\Administrator\\Desktop\\程序应用与实践\\skill\\health-report-action-card\\config\\rules.json"
+}

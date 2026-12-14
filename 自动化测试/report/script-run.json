@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-14T03:01:15.557Z",
+  "totalMs": 3897,
+  "screenshots": [
+    "01-总览.png",
+    "02-新建选题弹窗.png",
+    "03-选题库.png",
+    "04-热点池.png",
+    "04b-转选题后的选题库.png",
+    "05-素材库.png",
+    "06-发布日历.png",
+    "07-数据回流.png",
+    "08-数据管理.png",
+    "09-移动端375.png",
+    "10-深色模式-总览.png"
+  ],
+  "pageErrors": [],
+  "blockedExternalRequests": [
+    "https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js → net::ERR_FAILED",
+    "https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js → net::ERR_FAILED"
+  ],
+  "steps": [
+    {
+      "name": "打开工作台",
+      "detail": "导航 8 项，默认进入「总览」",
+      "ms": 333
+    },
+    {
+      "name": "新建选题",
+      "detail": "弹窗填写 → 保存 → 关闭弹窗",
+      "ms": 358
+    },
+    {
+      "name": "推进状态",
+      "detail": "灵感 → 写作中 → 待发布 → 已发布",
+      "ms": 351
+    },
+    {
+      "name": "热点转选题",
+      "detail": "点击「一键转选题」并保留来源关联",
+      "ms": 466
+    },
+    {
+      "name": "添加素材",
+      "detail": "新增图片素材并打标签",
+      "ms": 331
+    },
+    {
+      "name": "发布日历",
+      "detail": "选中 2026-12-18，读取当天排期",
+      "ms": 287
+    },
+    {
+      "name": "录入表现数据",
+      "detail": "阅读 3200 / 点赞 210 / 评论 36 / 收藏 88，自动算互动率",
+      "ms": 335
+    },
+    {
+      "name": "数据管理",
+      "detail": "数据概览 / 选题 / 8 / 热点 / 3 / 素材 / 6 / 表现数据 / 7 / 数据仅保存在当前浏览器，不会上传。",
+      "ms": 210
+    },
+    {
+      "name": "移动端适配",
+      "detail": "375×812 下导航横排、无横向溢出",
+      "ms": 445
+    },
+    {
+      "name": "深色模式",
+      "detail": "切换后被 html[data-theme=dark] 命中",
+      "ms": 508
+    },
+    {
+      "name": "刷新校验",
+      "detail": "数据与深色主题均从 localStorage 恢复",
+      "ms": 80
+    },
+    {
+      "name": "本地数据快照",
+      "detail": "{\"topics\":8,\"hotspots\":3,\"materials\":6,\"metrics\":7,\"bytes\":5010}",
+      "ms": 0
+    }
+  ],
+  "dataSummary": {
+    "topics": 8,
+    "hotspots": 3,
+    "materials": 6,
+    "metrics": 7,
+    "bytes": 5010
+  }
+}

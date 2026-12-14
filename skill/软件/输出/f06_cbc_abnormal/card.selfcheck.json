@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "issues": [],
+  "warnings": [],
+  "summary": {
+    "abnormal": 6,
+    "actions": 6,
+    "questions": 4,
+    "red": 2
+  }
+}

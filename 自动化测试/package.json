@@ -1,0 +1,17 @@
+{
+  "name": "content-ops-workbench-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "内容创作运营台 Playwright 端到端自动化测试",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "script": "node e2e_script.mjs",
+    "serve": "node server.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

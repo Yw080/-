@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>内容创作运营台 · 宣传片</title>
+    <style>
+      @font-face {
+        font-family: "NotoSC";
+        src: url("assets/fonts/noto-sc-400.woff2") format("woff2");
+        font-weight: 400;
+      }
+      @font-face {
+        font-family: "NotoSC";
+        src: url("assets/fonts/noto-sc-800.woff2") format("woff2");
+        font-weight: 700 800;
+      }
+      @font-face {
+        font-family: "JBMono";
+        src: url("assets/fonts/jbmono-400.woff2") format("woff2");
+        font-weight: 400;
+      }
+      @font-face {
+        font-family: "JBMono";
+        src: url("assets/fonts/jbmono-700.woff2") format("woff2");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "JBMono";
+        src: url("assets/fonts/jbmono-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      :root {
+        --paper: #f2f3f1;
+        --panel: #ffffff;
+        --ink: #14161a;
+        --text-2: #3d434d;
+        --muted: #6b7280;
+        --line: #14161a;
+        --line-soft: #dfe2e6;
+        --accent: #1e3a5f;
+        --accent-2: #2a5f8a;
+        --ochre: #a88450;
+        --green: #2f6b52;
+        --amber: #8a6b2f;
+        --red: #9b3540;
+        --font-display: "NotoSC", sans-serif;
+        --font-mono: "JBMono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1920px; height: 1080px; overflow: hidden;
+        background: #14161a;
+        font-family: var(--font-display);
+        -webkit-font-smoothing: antialiased;
+      }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+
+      /* ---------- background layers ---------- */
+      #bg { position: absolute; inset: 0; background: #14161a; z-index: 0; }
+      #grid {
+        position: absolute; inset: 0; z-index: 1; opacity: 0.5;
+        background-image:
+          repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0px, rgba(255,255,255,.035) 1px, transparent 1px, transparent 90px),
+          repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0px, rgba(255,255,255,.035) 1px, transparent 1px, transparent 90px);
+      }
+
+      /* ---------- scene shell ---------- */
+      .scene { position: absolute; inset: 0; z-index: 2; }
+      .anim { opacity: 0; }
+      .pad { position: absolute; inset: 0; padding: 92px 120px; }
+
+      .mono { font-family: var(--font-mono); }
+      .logo-svg { display: block; }
+      .kicker {
+        font-family: var(--font-mono); font-size: 20px; letter-spacing: 3px;
+        font-weight: 700; text-transform: uppercase;
+      }
+      .rule { height: 3px; width: 0px; }
+
+      /* ============ SCENE 1 : HOOK ============ */
+      #s1 .kicker { color: var(--ochre); }
+      #s1 .hook {
+        position: absolute; top: 300px; left: 120px;
+        color: #f6f7f5; font-size: 118px; font-weight: 800; line-height: 1.18;
+        letter-spacing: -2px;
+      }
+      #s1 .hook .ln { overflow: hidden; }
+      #s1 .hook .ln > span { display: inline-block; }
+      #s1 .hook em { font-style: normal; color: var(--ochre); }
+      #s1 .sub {
+        position: absolute; left: 124px; top: 600px; color: #9aa1ac;
+        font-size: 30px; letter-spacing: 1px;
+      }
+      #s1 .brandline {
+        position: absolute; left: 124px; bottom: 96px; display: flex; align-items: center; gap: 20px;
+      }
+      #s1 .brandline .mk {
+        width: 46px; height: 46px; background: var(--accent-2); color: #fff;
+        display: flex; align-items: center; justify-content: center;
+        border-radius: 8px;
+      }
+      #s1 .brandline .mk .logo-svg { width: 28px; height: 28px; }
+      #s1 .brandline .tx { color: #d7dbe1; font-size: 22px; letter-spacing: 2px; }
+
+      /* ============ SCENE 2 : INTRO ============ */
+      #s2 .kicker { color: var(--muted); }
+      #s2 .layout { position: absolute; inset: 0; display: flex; align-items: center; padding: 0 130px; gap: 64px; }
+      #s2 .mark {
+        width: 250px; height: 250px; flex: 0 0 250px; background: var(--ink);
+        border-radius: 22px; display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 22px 60px rgba(20,22,26,.18);
+      }
+      #s2 .mark .logo-svg { width: 150px; height: 150px; color: #fff; }
+      #s2 .mark .dot { position: absolute; }
+      #s2 .tt { color: var(--ink); }
+      #s2 .tt .h {
+        font-size: 104px; font-weight: 800; letter-spacing: -2px; line-height: 1.05;
+      }
+      #s2 .tt .e {
+        font-family: var(--font-mono); font-size: 26px; letter-spacing: 6px;
+        color: var(--accent); margin-top: 18px; font-weight: 700;
+      }
+      #s2 .tt .d { font-size: 34px; color: var(--text-2); margin-top: 30px; }
+      #s2 .tags { display: flex; gap: 14px; margin-top: 38px; }
+      #s2 .tags span {
+        font-family: var(--font-mono); font-size: 20px; color: var(--text-2);
+        border: 1px solid var(--line); border-radius: 7px; padding: 9px 18px; background: #fff;
+      }
+
+      /* ============ SCENE 3 : MODULES ============ */
+      #s3 .kicker { color: var(--muted); }
+      #s3 .title {
+        position: absolute; top: 150px; left: 120px; color: var(--ink);
+        font-size: 76px; font-weight: 800; letter-spacing: -1px;
+      }
+      #s3 .title .dash { display: inline-block; width: 46px; height: 5px; background: var(--ink); vertical-align: middle; margin-right: 22px; }
+      #s3 .grid2 {
+        position: absolute; top: 320px; left: 120px; right: 120px;
+        display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 22px;
+      }
+      #s3 .mod {
+        position: relative; background: #fff; border: 1px solid var(--line-soft);
+        border-top: 3px solid var(--ink); border-radius: 10px; padding: 28px 26px;
+        height: 220px;
+      }
+      #s3 .mod .no { font-family: var(--font-mono); font-size: 22px; color: var(--ochre); font-weight: 700; }
+      #s3 .mod .nm { font-size: 40px; font-weight: 800; color: var(--ink); margin-top: 30px; }
+      #s3 .mod .en { font-family: var(--font-mono); font-size: 15px; color: var(--muted); margin-top: 8px; letter-spacing: 1px; }
+
+      /* ============ SCENE 4 : LOOP ============ */
+      #s4 .kicker { color: #9fb3c9; }
+      #s4 .title {
+        position: absolute; top: 250px; left: 0; right: 0; text-align: center;
+        color: #f6f7f5; font-size: 76px; font-weight: 800; letter-spacing: -1px;
+      }
+      #s4 .flow {
+        position: absolute; top: 470px; left: 120px; right: 120px;
+        display: flex; align-items: center; justify-content: space-between;
+      }
+      #s4 .node {
+        width: 250px; height: 150px; background: #fff; border-top: 3px solid var(--accent-2);
+        border-radius: 10px; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 10px;
+      }
+      #s4 .node .no { font-family: var(--font-mono); font-size: 18px; color: var(--muted); }
+      #s4 .node .nm { font-size: 38px; font-weight: 800; color: var(--ink); }
+      #s4 .connector { position: relative; flex: 1; height: 3px; background: rgba(255,255,255,.25); margin: 0 6px; }
+      #s4 .connector .fill { position: absolute; inset: 0; background: var(--ochre); transform-origin: left center; transform: scaleX(0); }
+      #s4 .foot {
+        position: absolute; bottom: 190px; left: 0; right: 0; text-align: center;
+        font-family: var(--font-mono); font-size: 24px; color: #9aa1ac; letter-spacing: 2px;
+      }
+
+      /* ============ SCENE 5 : DATA ============ */
+      #s5 .kicker { color: var(--muted); }
+      #s5 .title {
+        position: absolute; top: 130px; left: 120px; color: var(--ink);
+        font-size: 76px; font-weight: 800; letter-spacing: -1px;
+      }
+      #s5 .title .dash { display: inline-block; width: 46px; height: 5px; background: var(--ink); vertical-align: middle; margin-right: 22px; }
+      #s5 .kpis {
+        position: absolute; top: 300px; left: 120px; right: 120px;
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px;
+      }
+      #s5 .kpi {
+        background: #fff; border: 1px solid var(--line-soft); border-top: 3px solid var(--ink);
+        border-radius: 10px; padding: 26px 28px;
+      }
+      #s5 .kpi.a { border-top-color: var(--amber); }
+      #s5 .kpi.b { border-top-color: var(--green); }
+      #s5 .kpi.c { border-top-color: var(--accent-2); }
+      #s5 .kpi.d { border-top-color: var(--accent); }
+      #s5 .kpi .lb { font-family: var(--font-mono); font-size: 18px; color: var(--muted); font-weight: 700; letter-spacing: 1px; }
+      #s5 .kpi .vl { font-family: var(--font-mono); font-size: 82px; font-weight: 800; color: var(--ink); margin-top: 18px; line-height: 1; }
+      #s5 .chart {
+        position: absolute; top: 590px; left: 120px; right: 120px; height: 340px;
+        background: #fff; border: 1px solid var(--line-soft); border-top: 3px solid var(--ink);
+        border-radius: 10px; padding: 28px 34px;
+      }
+      #s5 .chart .hd { font-family: var(--font-mono); font-size: 18px; color: var(--muted); font-weight: 700; letter-spacing: 1px; }
+      #s5 .bars { position: absolute; left: 34px; right: 34px; top: 80px; bottom: 40px; display: flex; align-items: flex-end; gap: 24px; }
+      #s5 .barwrap { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 10px; }
+      #s5 .bar { width: 100%; max-width: 120px; background: var(--accent); border: 1px solid var(--ink); transform-origin: 50% 100%; }
+      #s5 .bar .val { font-family: var(--font-mono); font-size: 16px; color: var(--text-2); text-align: center; }
+      #s5 .bar .day { font-family: var(--font-mono); font-size: 16px; color: var(--muted); text-align: center; }
+
+      /* ============ SCENE 6 : CTA ============ */
+      #s6 { display: flex; align-items: center; justify-content: center; }
+      #s6 .center { text-align: center; width: 100%; }
+      #s6 .mk {
+        width: 92px; height: 92px; margin: 0 auto 26px; background: #fff; color: var(--accent);
+        border-radius: 16px; display: flex; align-items: center; justify-content: center;
+      }
+      #s6 .mk .logo-svg { width: 56px; height: 56px; }
+      #s6 .url {
+        display: inline-block; margin-top: 28px; padding: 12px 24px;
+        font-family: var(--font-mono); font-size: 24px; letter-spacing: .3px;
+        color: #e8eef5; background: rgba(255,255,255,.08);
+        border: 1px solid rgba(255,255,255,.28); border-radius: 8px;
+        word-break: break-all;
+      }
+      #s6 .url .hint { display: block; font-size: 15px; color: #9fb3c9; letter-spacing: 3px; margin-bottom: 10px; }
+      #s6 .sl {
+        color: #fff; font-size: 92px; font-weight: 800; letter-spacing: -2px; line-height: 1.12;
+      }
+      #s6 .sl em { font-style: normal; color: var(--ochre); }
+      #s6 .line { width: 0px; height: 4px; background: var(--ochre); margin: 30px auto 0; }
+      #s6 .sub {
+        font-family: var(--font-mono); font-size: 24px; color: #aebccd; letter-spacing: 3px; margin-top: 24px;
+      }
+      #s6 .foot {
+        position: absolute; bottom: 80px; left: 0; right: 0; text-align: center;
+        font-family: var(--font-mono); font-size: 20px; color: #a9bacb; letter-spacing: 2px;
+      }
+      #s6 .live {
+        position: absolute; top: 92px; left: 120px; display: flex; align-items: center; gap: 12px;
+        font-family: var(--font-mono); font-size: 22px; color: #cfe0d6; letter-spacing: 2px;
+      }
+      #s6 .live .d { width: 12px; height: 12px; border-radius: 50%; background: #5ec08a; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="grid"></div>
+      <audio id="music" class="clip" data-start="0" data-duration="30" data-track-index="9"
+             data-volume="0.9" data-fade-in="1.0" data-fade-out="1.8" preload="auto">
+        <source src="assets/music.wav" type="audio/wav">
+      </audio>
+
+      <!-- ================= SCENE 1 : HOOK ================= -->
+      <section class="scene clip" id="s1" data-start="0" data-duration="5" data-track-index="0">
+        <div class="pad">
+          <div class="kicker anim" id="s1-k">CONTENT OPS / WORKBENCH · 2026</div>
+          <div class="hook" id="s1-h">
+            <div class="ln"><span class="anim">让每一份灵感</span></div>
+            <div class="ln"><span class="anim">都<em>不被辜负</em></span></div>
+          </div>
+          <div class="sub anim" id="s1-s">从选题、排期到复盘，让创作有据可查。</div>
+          <div class="brandline anim" id="s1-b">
+            <div class="mk">
+              <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3.5h8.2L18 7.3v12.2c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1V4.5c0-.6.4-1 1-1z"/>
+                <path d="M14 3.5v4h4"/>
+                <path d="M8 11h7M8 14h7M8 17h4.5"/>
+              </svg>
+            </div>
+            <div class="tx mono">CONTENT OPS WORKBENCH</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 2 : INTRO ================= -->
+      <section class="scene clip" id="s2" data-start="5" data-duration="5" data-track-index="1">
+        <div class="pad">
+          <div class="kicker anim" id="s2-k" style="position:absolute;top:92px;left:120px;">01 / PRODUCT</div>
+          <div class="layout">
+            <div class="mark anim" id="s2-m">
+              <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3.5h8.2L18 7.3v12.2c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1V4.5c0-.6.4-1 1-1z"/>
+                <path d="M14 3.5v4h4"/>
+                <path d="M8 11h7M8 14h7M8 17h4.5"/>
+              </svg>
+            </div>
+            <div class="tt">
+              <div class="h anim" id="s2-h">内容创作<br>运营台</div>
+              <div class="e anim" id="s2-e">CONTENT OPS WORKBENCH</div>
+              <div class="d anim" id="s2-d">一站式管理选题、素材、排期与数据。</div>
+              <div class="tags anim" id="s2-t"><span>零依赖</span><span>本地优先</span><span>打开即用</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 3 : MODULES ================= -->
+      <section class="scene clip" id="s3" data-start="10" data-duration="5" data-track-index="2">
+        <div class="pad">
+          <div class="kicker anim" id="s3-k" style="position:absolute;top:92px;left:120px;">02 / MODULES</div>
+          <div class="title anim" id="s3-t"><span class="dash"></span>八大模块 · 全程掌控</div>
+          <div class="grid2" id="s3-g">
+            <div class="mod anim"><div class="no">01</div><div class="nm">总览</div><div class="en">OVERVIEW</div></div>
+            <div class="mod anim"><div class="no">02</div><div class="nm">选题库</div><div class="en">TOPICS</div></div>
+            <div class="mod anim"><div class="no">03</div><div class="nm">热点池</div><div class="en">HOTSPOTS</div></div>
+            <div class="mod anim"><div class="no">04</div><div class="nm">素材库</div><div class="en">MATERIALS</div></div>
+            <div class="mod anim"><div class="no">05</div><div class="nm">发布日历</div><div class="en">CALENDAR</div></div>
+            <div class="mod anim"><div class="no">06</div><div class="nm">数据回流</div><div class="en">METRICS</div></div>
+            <div class="mod anim"><div class="no">07</div><div class="nm">搭建记录</div><div class="en">BUILD LOG</div></div>
+            <div class="mod anim"><div class="no">08</div><div class="nm">数据管理</div><div class="en">DATA</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 4 : LOOP ================= -->
+      <section class="scene clip" id="s4" data-start="15" data-duration="5" data-track-index="3">
+        <div class="pad">
+          <div class="kicker anim" id="s4-k" style="position:absolute;top:92px;left:120px;">03 / WORKFLOW</div>
+          <div class="title anim" id="s4-t">一条链路，从灵感到复盘</div>
+          <div class="flow" id="s4-f">
+            <div class="node anim"><div class="no">01</div><div class="nm">热点池</div></div>
+            <div class="connector"><div class="fill"></div></div>
+            <div class="node anim"><div class="no">02</div><div class="nm">选题库</div></div>
+            <div class="connector"><div class="fill"></div></div>
+            <div class="node anim"><div class="no">03</div><div class="nm">发布日历</div></div>
+            <div class="connector"><div class="fill"></div></div>
+            <div class="node anim"><div class="no">04</div><div class="nm">数据回流</div></div>
+            <div class="connector"><div class="fill"></div></div>
+            <div class="node anim"><div class="no">05</div><div class="nm">复盘</div></div>
+          </div>
+          <div class="foot anim" id="s4-ft">HOTSPOT → TOPIC → SCHEDULE → METRICS → REVIEW</div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 5 : DATA ================= -->
+      <section class="scene clip" id="s5" data-start="20" data-duration="5" data-track-index="4">
+        <div class="pad">
+          <div class="kicker anim" id="s5-k" style="position:absolute;top:92px;left:120px;">04 / INSIGHT</div>
+          <div class="title anim" id="s5-t"><span class="dash"></span>让数据说话</div>
+          <div class="kpis" id="s5-kp">
+            <div class="kpi a"><div class="lb">本周待发布</div><div class="vl" id="kv1">00</div></div>
+            <div class="kpi b"><div class="lb">本月已发布</div><div class="vl" id="kv2">00</div></div>
+            <div class="kpi c"><div class="lb">本月总阅读</div><div class="vl" id="kv3">00</div></div>
+            <div class="kpi d"><div class="lb">选题转化率</div><div class="vl" id="kv4">00</div></div>
+          </div>
+          <div class="chart anim" id="s5-ch">
+            <div class="hd">近 7 日阅读趋势</div>
+            <div class="bars" id="s5-bars">
+              <div class="barwrap"><div class="bar" style="height:120px"></div><div class="val">1.2k</div><div class="day">D-6</div></div>
+              <div class="barwrap"><div class="bar" style="height:165px"></div><div class="val">1.7k</div><div class="day">D-5</div></div>
+              <div class="barwrap"><div class="bar" style="height:140px"></div><div class="val">1.4k</div><div class="day">D-4</div></div>
+              <div class="barwrap"><div class="bar" style="height:210px"></div><div class="val">2.1k</div><div class="day">D-3</div></div>
+              <div class="barwrap"><div class="bar" style="height:185px"></div><div class="val">1.9k</div><div class="day">D-2</div></div>
+              <div class="barwrap"><div class="bar" style="height:250px"></div><div class="val">2.5k</div><div class="day">D-1</div></div>
+              <div class="barwrap"><div class="bar" style="height:278px"></div><div class="val">2.8k</div><div class="day">TODAY</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SCENE 6 : CTA ================= -->
+      <section class="scene clip" id="s6" data-start="25" data-duration="5" data-track-index="5">
+        <div class="live anim"><span class="d"></span>LOCAL FIRST · DATA STAYS WITH YOU</div>
+        <div class="center">
+          <div class="mk anim">
+            <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3.5h8.2L18 7.3v12.2c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1V4.5c0-.6.4-1 1-1z"/>
+              <path d="M14 3.5v4h4"/>
+              <path d="M8 11h7M8 14h7M8 17h4.5"/>
+            </svg>
+          </div>
+          <div class="sl anim">从灵感到复盘<br><em>一篇不落</em></div>
+          <div class="line" id="s6-line"></div>
+          <div class="sub anim" id="s6-sub">内容创作运营台 · 打开即用</div>
+          <div class="url anim" id="s6-url"><span class="hint">立即体验 · 公网链接</span>https://content-ops-workbench-19319.app.workbuddy.host/?sharecode=5L4YGZTTFL</div>
+        </div>
+        <div class="foot anim">CONTENT OPS WORKBENCH &nbsp;/&nbsp; V1.0.0</div>
+      </section>
+    </div>
+
+    <script src="assets/gsap.min.js"></script>
+    <script>
+      gsap.registerPlugin();
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+
+      /* ---------- background tone shifts ---------- */
+      tl.to("#bg", { backgroundColor: "#f2f3f1", duration: 0.5, ease: "none" }, 4.75);
+      tl.to("#grid", { opacity: 0.55, duration: 0.4, ease: "none" }, 4.9);
+      tl.to("#grid", { opacity: 0.12, duration: 0.4, ease: "none" }, 9.8);
+      tl.to("#bg", { backgroundColor: "#14161a", duration: 0.5, ease: "none" }, 14.75);
+      tl.to("#grid", { opacity: 0.5, duration: 0.4, ease: "none" }, 14.9);
+      tl.to("#bg", { backgroundColor: "#f2f3f1", duration: 0.5, ease: "none" }, 19.75);
+      tl.to("#grid", { opacity: 0.55, duration: 0.4, ease: "none" }, 19.9);
+      tl.to("#bg", { backgroundColor: "#1e3a5f", duration: 0.5, ease: "none" }, 24.75);
+      tl.to("#grid", { opacity: 0.18, duration: 0.4, ease: "none" }, 24.9);
+
+      /* ================= SCENE 1 : 0-5 ================= */
+      tl.fromTo("#s1-k", {opacity:0.3, y:-10}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 0);
+      tl.fromTo("#s1-h .ln:first-child span", {opacity:0.25, yPercent:22}, {opacity:1, yPercent:0, duration:0.8, ease:"power4.out"}, 0);
+      tl.fromTo("#s1-h .ln:nth-child(2) span", {opacity:0, yPercent:110}, {opacity:1, yPercent:0, duration:0.8, ease:"power4.out"}, 1.0);
+      tl.fromTo("#s1-s", {opacity:0, y:24}, {opacity:1, y:0, duration:0.7, ease:"power2.out"}, 1.9);
+      tl.fromTo("#s1-b", {opacity:0, y:20}, {opacity:1, y:0, duration:0.7, ease:"power2.out"}, 2.7);
+      tl.to("#s1 .pad", {opacity:0, duration:0.5, ease:"power2.inOut"}, 4.6);
+
+      /* ================= SCENE 2 : 5-10 ================= */
+      tl.fromTo("#s2-k", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.5, ease:"power2.out"}, 5.15);
+      tl.fromTo("#s2-m", {opacity:0, scale:0.82, x:-40}, {opacity:1, scale:1, x:0, duration:0.9, ease:"back.out(1.7)"}, 5.35);
+      tl.fromTo("#s2-h", {opacity:0, y:40}, {opacity:1, y:0, duration:0.8, ease:"power4.out"}, 5.6);
+      tl.fromTo("#s2-e", {opacity:0, y:20}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 6.35);
+      tl.fromTo("#s2-d", {opacity:0, y:20}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 6.7);
+      tl.fromTo("#s2-t span", {opacity:0, y:16}, {opacity:1, y:0, duration:0.5, stagger:0.12, ease:"power2.out"}, 7.2);
+      tl.to("#s2 .layout, #s2-k", {opacity:0, duration:0.45, ease:"power2.inOut"}, 9.55);
+
+      /* ================= SCENE 3 : 10-15 ================= */
+      tl.fromTo("#s3-k", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.5, ease:"power2.out"}, 10.15);
+      tl.fromTo("#s3-t", {opacity:0, x:-30}, {opacity:1, x:0, duration:0.7, ease:"power4.out"}, 10.35);
+      tl.fromTo("#s3-g .mod", {opacity:0, y:40, scale:0.94}, {opacity:1, y:0, scale:1, duration:0.55, stagger:0.13, ease:"back.out(1.6)"}, 10.8);
+      tl.to("#s3 .title, #s3-k, #s3-g", {opacity:0, duration:0.45, ease:"power2.inOut"}, 14.55);
+
+      /* ================= SCENE 4 : 15-20 ================= */
+      tl.fromTo("#s4-k", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.5, ease:"power2.out"}, 15.15);
+      tl.fromTo("#s4-t", {opacity:0, y:34}, {opacity:1, y:0, duration:0.7, ease:"power4.out"}, 15.35);
+      tl.fromTo("#s4-f .node", {opacity:0, y:44, scale:0.92}, {opacity:1, y:0, scale:1, duration:0.55, stagger:0.42, ease:"back.out(1.6)"}, 15.9);
+      tl.fromTo("#s4-f .connector .fill", {scaleX:0}, {scaleX:1, duration:0.42, stagger:0.42, ease:"power2.inOut"}, 16.15);
+      tl.fromTo("#s4-ft", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 18.6);
+      tl.to("#s4 .title, #s4-k, #s4-f, #s4-ft", {opacity:0, duration:0.45, ease:"power2.inOut"}, 19.55);
+
+      /* ================= SCENE 5 : 20-25 ================= */
+      tl.fromTo("#s5-k", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.5, ease:"power2.out"}, 20.15);
+      tl.fromTo("#s5-t", {opacity:0, x:-30}, {opacity:1, x:0, duration:0.7, ease:"power4.out"}, 20.35);
+      tl.fromTo("#s5-kp .kpi", {opacity:0, y:36}, {opacity:1, y:0, duration:0.55, stagger:0.14, ease:"back.out(1.6)"}, 20.7);
+      tl.fromTo("#s5-ch", {opacity:0, y:40}, {opacity:1, y:0, duration:0.7, ease:"power2.out"}, 21.5);
+      tl.fromTo("#s5-bars .bar", {scaleY:0}, {scaleY:1, duration:0.65, stagger:0.11, ease:"power3.out"}, 21.8);
+
+      function counter(id, end, at, dur, suffix, decimals) {
+        const o = { v: 0 };
+        tl.to(o, {
+          v: end, duration: dur, ease: "power2.out",
+          onUpdate: function () {
+            const el = document.getElementById(id);
+            if (!el) return;
+            const n = decimals ? o.v.toFixed(decimals) : Math.round(o.v).toString();
+            el.textContent = n + (suffix || "");
+          }
+        }, at);
+      }
+      counter("kv1", 6, 21.05, 1.3, "", 0);
+      counter("kv2", 18, 21.2, 1.3, "", 0);
+      counter("kv3", 128.4, 21.35, 1.3, "K", 1);
+      counter("kv4", 72, 21.5, 1.3, "%", 0);
+      tl.to("#s5 .title, #s5-k, #s5-kp, #s5-ch", {opacity:0, duration:0.45, ease:"power2.inOut"}, 24.55);
+
+      /* ================= SCENE 6 : 25-30 ================= */
+      tl.fromTo("#s6 .live", {opacity:0, y:-16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 25.2);
+      tl.fromTo("#s6 .mk", {opacity:0, scale:0.6}, {opacity:1, scale:1, duration:0.7, ease:"back.out(1.8)"}, 25.4);
+      tl.fromTo("#s6 .sl", {opacity:0, y:46}, {opacity:1, y:0, duration:0.85, ease:"power4.out"}, 25.75);
+      tl.fromTo("#s6-line", {width:0}, {width:360, duration:0.8, ease:"power2.inOut"}, 26.7);
+      tl.fromTo("#s6-sub", {opacity:0, y:20}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 26.85);
+      tl.fromTo("#s6-url", {opacity:0, y:24, scale:0.96}, {opacity:1, y:0, scale:1, duration:0.8, ease:"back.out(1.5)"}, 27.35);
+      tl.fromTo("#s6 .foot", {opacity:0, y:16}, {opacity:1, y:0, duration:0.6, ease:"power2.out"}, 28.1);
+      tl.to("#s6 .foot", {opacity:0.35, duration:0.6, ease:"power2.inOut"}, 29.2);
+
+      tl.seek(0);
+    </script>
+  </body>
+</html>

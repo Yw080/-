@@ -1,0 +1,51 @@
+{
+  "actions": [
+    {
+      "priority": 1,
+      "item": "估算肾小球滤过率",
+      "grade": "RED",
+      "action": "带报告到肾内科门诊，评估估算肾小球滤过率异常的原因",
+      "time_window": "2 周内",
+      "owner": "门诊"
+    },
+    {
+      "priority": 2,
+      "item": "尿酸",
+      "grade": "YELLOW",
+      "action": "复查尿酸，同时调整与内脏浓汤相关的习惯",
+      "time_window": "1–3 个月内",
+      "owner": "自己 + 门诊"
+    },
+    {
+      "priority": 3,
+      "item": "肌酐",
+      "grade": "YELLOW",
+      "action": "复查肌酐，同时调整与肌肉量相关的习惯",
+      "time_window": "1–3 个月内",
+      "owner": "自己 + 门诊"
+    },
+    {
+      "priority": 4,
+      "item": "胱抑素C",
+      "grade": "YELLOW",
+      "action": "复查胱抑素C，同时调整与肌肉量相关的习惯",
+      "time_window": "1–3 个月内",
+      "owner": "自己 + 门诊"
+    },
+    {
+      "priority": 5,
+      "item": "尿素",
+      "grade": "WATCH",
+      "action": "记录尿素，下次体检看趋势",
+      "time_window": "下次体检",
+      "owner": "自己"
+    }
+  ],
+  "questions": [
+    "估算肾小球滤过率 68 mL/min（参考 ≥90），需要进一步检查吗？",
+    "尿酸 560 μmol/L（参考 208–428），需要进一步检查吗？",
+    "肌酐 118 μmol/L（参考 57–97），需要进一步检查吗？",
+    "胱抑素C 1.32 mg/L（参考 0.6–1.1），需要进一步检查吗？"
+  ],
+  "normal_summary": "无正常项"
+}

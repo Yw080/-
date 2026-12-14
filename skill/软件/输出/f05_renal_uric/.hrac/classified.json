@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "age": 63,
+    "sex": "男",
+    "history": "高血压",
+    "report_date": "2026-08-30",
+    "source_type": "text"
+  },
+  "items": [
+    {
+      "name": "肌酐",
+      "value": 118.0,
+      "qualitative": null,
+      "unit": "μmol/L",
+      "ref_low": 57.0,
+      "ref_high": 97.0,
+      "ref_text": "57-97",
+      "flag": "high",
+      "section": "肾功能",
+      "raw": "肌酐         118      μmol/L      57-97         ↑",
+      "ref_missing": false,
+      "needs_confirm": false,
+      "flag_script": "high",
+      "borderline": false,
+      "judge": "value"
+    },
+    {
+      "name": "尿素",
+      "value": 8.6,
+      "qualitative": null,
+      "unit": "mmol/L",
+      "ref_low": 3.1,
+      "ref_high": 8.0,
+      "ref_text": "3.1-8.0",
+      "flag": "high",
+      "section": "肾功能",
+      "raw": "尿素         8.6      mmol/L      3.1-8.0       ↑",
+      "ref_missing": false,
+      "needs_confirm": false,
+      "flag_script": "high",
+      "borderline": false,
+      "judge": "value"
+    },
+    {
+      "name": "尿酸",
+      "value": 560.0,
+      "qualitative": null,
+      "unit": "μmol/L",
+      "ref_low": 208.0,
+      "ref_high": 428.0,
+      "ref_text": "208-428",
+      "flag": "high",
+      "section": "肾功能",
+      "raw": "尿酸         560      μmol/L      208-428       ↑",
+      "ref_missing": false,
+      "needs_confirm": false,
+      "flag_script": "high",
+      "borderline": false,
+      "judge": "value"
+    },
+    {
+      "name": "估算肾小球滤过率",
+      "value": 68.0,
+      "qualitative": null,
+      "unit": "mL/min",
+      "ref_low": 90.0,
+      "ref_high": null,
+      "ref_text": "≥90",
+      "flag": "low",
+      "section": "肾功能",
+      "raw": "估算肾小球滤过率 68   mL/min      ≥90           ↓",
+      "ref_missing": false,
+      "needs_confirm": false,
+      "flag_script": "low",
+      "borderline": false,
+      "judge": "value"
+    },
+    {
+      "name": "胱抑素C",
+      "value": 1.32,
+      "qualitative": null,
+      "unit": "mg/L",
+      "ref_low": 0.6,
+      "ref_high": 1.1,
+      "ref_text": "0.6-1.1",
+      "flag": "high",
+      "section": "肾功能",
+      "raw": "胱抑素C      1.32     mg/L        0.6-1.1       ↑",
+      "ref_missing": false,
+      "needs_confirm": false,
+      "flag_script": "high",
+      "borderline": false,
+      "judge": "value"
+    }
+  ],
+  "counts": {
+    "high": 4,
+    "low": 1,
+    "normal": 0,
+    "unknown": 0,
+    "borderline": 0
+  },
+  "stats": {
+    "total": 5,
+    "abnormal": 5,
+    "unknown": 0,
+    "needs_confirm": 0
+  },
+  "config": "D:\\Users\\Administrator\\Desktop\\程序应用与实践\\skill\\health-report-action-card\\config\\thresholds.json"
+}

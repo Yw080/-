@@ -1,0 +1,59 @@
+{
+  "actions": [
+    {
+      "priority": 1,
+      "item": "血小板计数",
+      "grade": "RED",
+      "action": "带报告到血液科门诊，评估血小板计数异常的原因",
+      "time_window": "2 周内",
+      "owner": "门诊"
+    },
+    {
+      "priority": 2,
+      "item": "血红蛋白",
+      "grade": "RED",
+      "action": "带报告到血液科门诊，评估血红蛋白异常的原因",
+      "time_window": "2 周内",
+      "owner": "门诊"
+    },
+    {
+      "priority": 3,
+      "item": "白细胞计数",
+      "grade": "YELLOW",
+      "action": "复查白细胞计数，同时调整与感染相关的习惯",
+      "time_window": "1–3 个月内",
+      "owner": "自己 + 门诊"
+    },
+    {
+      "priority": 4,
+      "item": "红细胞计数",
+      "grade": "YELLOW",
+      "action": "复查红细胞计数，同时调整与铁摄入相关的习惯",
+      "time_window": "1–3 个月内",
+      "owner": "自己 + 门诊"
+    },
+    {
+      "priority": 5,
+      "item": "中性粒细胞百分比",
+      "grade": "WATCH",
+      "action": "记录中性粒细胞百分比，下次体检看趋势",
+      "time_window": "下次体检",
+      "owner": "自己"
+    },
+    {
+      "priority": 6,
+      "item": "红细胞压积",
+      "grade": "WATCH",
+      "action": "记录红细胞压积，下次体检看趋势",
+      "time_window": "下次体检",
+      "owner": "自己"
+    }
+  ],
+  "questions": [
+    "血小板计数 88 10^9/L（参考 125–350），需要进一步检查吗？",
+    "血红蛋白 98 g/L（参考 115–150），需要进一步检查吗？",
+    "白细胞计数 11.2 10^9/L（参考 3.5–9.5），需要进一步检查吗？",
+    "红细胞计数 3.62 10^12/L（参考 3.8–5.1），需要进一步检查吗？"
+  ],
+  "normal_summary": "无正常项"
+}

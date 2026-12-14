@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>内容创作运营台</title>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3.5h8.2L18 7.3v12.2c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1V4.5c0-.6.4-1 1-1z"/>
+            <path d="M14 3.5v4h4"/>
+            <path d="M8 11h7M8 14h7M8 17h4.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">内容创作运营台</div>
+          <div class="brand-sub">CONTENT OPS WORKBENCH</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="主导航"></nav>
+      <div class="sidebar-foot">
+        <div class="env-chip"><span class="dot"></span> 本地运行 · 数据不上传</div>
+        <div class="version" id="version-label"></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <div class="crumb" id="crumb"></div>
+          <h1 id="page-title"></h1>
+        </div>
+        <div class="top-actions">
+          <button class="mode-toggle" type="button" id="mode-toggle" data-action="toggle-mode" title="切换浅色 / 深色" aria-label="切换浅色 / 深色"></button>
+          <span class="live-pill">LIVE</span>
+          <input id="global-search" type="search" placeholder="搜索选题 / 素材 / 热点" aria-label="全局搜索">
+          <button class="btn btn-primary" data-action="new-topic">+ 新建选题</button>
+        </div>
+      </header>
+      <div class="view" id="view"></div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+  <script src="app.js" defer></script>
+</body>
+</html>

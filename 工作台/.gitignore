@@ -1,0 +1,17 @@
+# 密钥与本地环境配置（绝不提交）
+.env
+.env.local
+.env.*.local
+
+# 允许提交密钥模板
+!.env.example
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# 系统文件与日志
+.DS_Store
+Thumbs.db
+*.log

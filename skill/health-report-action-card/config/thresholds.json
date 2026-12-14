@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "borderline": {
+    "enabled": true,
+    "ratio_of_range": 0.05,
+    "ratio_of_single_bound": 0.05
+  },
+  "float_epsilon": 1e-9,
+  "notes": [
+    "ratio_of_range：参考区间有上下限时，临界带宽度 = (上限-下限) x 该比例",
+    "ratio_of_single_bound：只有单侧边界时，临界带宽度 = 边界值绝对值 x 该比例",
+    "临界带只扩大提示范围，不改变 high/low/normal 的判定，异常方向仍以数值为准"
+  ]
+}

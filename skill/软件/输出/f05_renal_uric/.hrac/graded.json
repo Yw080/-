@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "age": 63,
+    "sex": "男",
+    "history": "高血压",
+    "report_date": "2026-08-30",
+    "source_type": "text"
+  },
+  "items": [
+    {
+      "name": "估算肾小球滤过率",
+      "value": 68.0,
+      "unit": "mL/min",
+      "ref_low": 90.0,
+      "ref_high": null,
+      "ref_text": "≥90",
+      "flag": "low",
+      "borderline": false,
+      "state": "low",
+      "matched_rule": "估算肾小球滤过率",
+      "grade": "RED",
+      "rule_missing": false,
+      "section": "肾功能",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "尿酸",
+      "value": 560.0,
+      "unit": "μmol/L",
+      "ref_low": 208.0,
+      "ref_high": 428.0,
+      "ref_text": "208-428",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "尿酸",
+      "grade": "YELLOW",
+      "rule_missing": false,
+      "section": "肾功能",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "肌酐",
+      "value": 118.0,
+      "unit": "μmol/L",
+      "ref_low": 57.0,
+      "ref_high": 97.0,
+      "ref_text": "57-97",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "肌酐",
+      "grade": "YELLOW",
+      "rule_missing": false,
+      "section": "肾功能",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "胱抑素C",
+      "value": 1.32,
+      "unit": "mg/L",
+      "ref_low": 0.6,
+      "ref_high": 1.1,
+      "ref_text": "0.6-1.1",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "胱抑素C",
+      "grade": "YELLOW",
+      "rule_missing": false,
+      "section": "肾功能",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    },
+    {
+      "name": "尿素",
+      "value": 8.6,
+      "unit": "mmol/L",
+      "ref_low": 3.1,
+      "ref_high": 8.0,
+      "ref_text": "3.1-8.0",
+      "flag": "high",
+      "borderline": false,
+      "state": "high",
+      "matched_rule": "尿素",
+      "grade": "WATCH",
+      "rule_missing": false,
+      "section": "肾功能",
+      "qualitative": null,
+      "needs_confirm": false,
+      "flag_conflict": false
+    }
+  ],
+  "unresolved": [],
+  "red_set": [
+    "估算肾小球滤过率"
+  ],
+  "yellow_set": [
+    "尿酸",
+    "肌酐",
+    "胱抑素C"
+  ],
+  "watch_set": [
+    "尿素"
+  ],
+  "ordered": [
+    {
+      "name": "估算肾小球滤过率",
+      "grade": "RED"
+    },
+    {
+      "name": "尿酸",
+      "grade": "YELLOW"
+    },
+    {
+      "name": "肌酐",
+      "grade": "YELLOW"
+    },
+    {
+      "name": "胱抑素C",
+      "grade": "YELLOW"
+    },
+    {
+      "name": "尿素",
+      "grade": "WATCH"
+    }
+  ],
+  "counts": {
+    "RED": 1,
+    "YELLOW": 3,
+    "WATCH": 1
+  },
+  "rule_missing": [],
+  "rules_path": "D:\\Users\\Administrator\\Desktop\\程序应用与实践\\skill\\health-report-action-card\\config\\rules.json"
+}
